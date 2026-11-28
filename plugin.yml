@@ -1,0 +1,15 @@
+name: CustomShop
+version: 1.0.0
+main: com.server.customshop.CustomShopPlugin
+api-version: "1.20"
+depend: [Vault]
+commands:
+  shop:
+    description: Open the server shop menu
+    aliases: [sh]
+    usage: /shop
+permissions:
+  customshop.use:
+    description: Allows using the shop
+    default: true
+    
